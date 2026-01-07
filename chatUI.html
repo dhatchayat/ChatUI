@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chat UI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ece5dd;
+}
+
+/* Chat container */
+.chat-container {
+    max-width: 400px;
+    height: 100vh;
+    margin: auto;
+    background: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.chat-header {
+    background: #075e54;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Chat body */
+.chat-body {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+/* Messages */
+.message {
+    max-width: 70%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* Sender */
+.sender {
+    background: #dcf8c6;
+    margin-left: auto;
+    border-bottom-right-radius: 0;
+}
+
+/* Receiver */
+.receiver {
+    background: #ffffff;
+    margin-right: auto;
+    border-bottom-left-radius: 0;
+}
+
+/* Footer */
+.chat-footer {
+    padding: 10px;
+    background: #ddd;
+    display: flex;
+}
+
+/* Input */
+.chat-footer input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        Chat with Alex
+    </div>
+
+    <div class="chat-body">
+        <div class="message receiver">
+            Hi 👋 How are you?
+        </div>
+
+        <div class="message sender">
+            I'm good 😊 What about you?
+        </div>
+
+        <div class="message receiver">
+            Doing great! Working on UI design.
+        </div>
+
+        <div class="message sender">
+            Nice! This chat UI looks cool 😎
+        </div>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text" placeholder="Type a message...">
+    </div>
+
+</div>
+
+</body>
+</html>
